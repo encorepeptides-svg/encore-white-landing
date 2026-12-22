@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#071724">
+<title>Encore Bio Labs · Bienvenido</title>
+<meta name="description" content="Encore Bio Labs ofrece péptidos de grado investigación con certificación COA y envío internacional.">
+<link rel="canonical" href="https://info.encorebiolabs.mx/">
+<link rel="icon" type="image/svg+xml" href="https://www.encorebiolabs.mx/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#071724;
+--text:#ffffff;
+--text-muted:#94a3b8;
+--accent:#5CCAC1;
+--accent-dark:#0D9597;
+--gold:#ffd236;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+
+/* Top Bar */
+.top-bar{background:#000;color:var(--text-muted);text-align:center;padding:8px 16px;font-size:12px;border-bottom:1px solid rgba(255,255,255,0.1)}
+.top-bar span{color:var(--accent);font-weight:600}
+
+/* Header */
+.header{padding:20px 32px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(255,255,255,0.05)}
+.logo svg{height:28px;width:auto}
+.nav-links{display:flex;gap:20px;font-size:13px;color:var(--text-muted)}
+.nav-links a{color:var(--text-muted);text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:#fff}
+
+/* Main Content */
+.main{max-width:1100px;margin:0 auto;padding:60px 32px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;min-height:80vh}
+
+/* Left Column */
+.hero-content{display:flex;flex-direction:column;gap:24px}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:2px;color:var(--accent);font-weight:600}
+h1{font-family:'Playfair Display',serif;font-size:48px;font-weight:400;line-height:1.15;color:#fff}
+h1 em{font-style:italic;color:var(--accent)}
+.subtitle{font-size:16px;color:var(--text-muted);line-height:1.7;max-width:480px}
+
+/* Discount Block */
+.discount-block{display:flex;align-items:baseline;gap:16px;margin:10px 0}
+.discount-number{font-family:'Playfair Display',serif;font-size:80px;font-weight:400;color:#fff;line-height:1}
+.discount-label{font-size:14px;text-transform:uppercase;letter-spacing:2px;color:var(--accent);font-weight:600}
+.discount-note{font-size:13px;color:var(--text-muted);margin-top:-10px}
+
+/* CTA Button */
+.cta-btn{display:inline-flex;align-items:center;justify-content:center;padding:16px 32px;background:var(--accent);color:var(--bg);text-decoration:none;border-radius:50px;font-size:16px;font-weight:600;transition:all .3s ease;width:fit-content;margin-top:10px}
+.cta-btn:hover{background:#fff;transform:translateY(-2px)}
+.cta-secondary{display:inline-flex;align-items:center;gap:8px;color:var(--text-muted);text-decoration:none;font-size:14px;margin-top:16px;transition:color .2s}
+.cta-secondary:hover{color:#fff}
+
+/* Right Column (Vial Placeholder) */
+.visual{display:flex;justify-content:center;align-items:center;position:relative}
+.vial-container{width:300px;height:400px;background:radial-gradient(circle, rgba(92,202,193,0.1) 0%, transparent 70%);border-radius:50%;display:flex;justify-content:center;align-items:center;position:relative}
+.vial-container::before{content:'';position:absolute;width:200px;height:200px;border:1px solid rgba(255,255,255,0.1);border-radius:50%}
+.vial-svg{width:120px;height:auto;filter:drop-shadow(0 0 20px rgba(92,202,193,0.3))}
+
+/* Footer */
+.footer{padding:40px 32px;text-align:center;border-top:1px solid rgba(255,255,255,0.05);font-size:12px;color:var(--text-muted)}
+.footer a{color:var(--accent);text-decoration:none}
+.footer-links{display:flex;justify-content:center;gap:16px;margin-bottom:16px}
+
+/* Mobile */
+@media(max-width:768px){
+.main{grid-template-columns:1fr;text-align:center;padding:40px 24px;gap:40px}
+h1{font-size:36px}
+.discount-number{font-size:60px}
+.hero-content{align-items:center}
+.visual{order:-1}
+.vial-container{width:200px;height:250px}
+.header{flex-direction:column;gap:16px}
+.nav-links{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar">
+SOLO INVESTIGACIÓN · NO USO HUMANO · <span>30% OFF</span> EN TU PRIMER PEDIDO
+</div>
+
+<!-- Header -->
+<div class="header">
+<div class="logo">
+<svg viewBox="0 0 200 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5CCAC1"/>
+<stop offset="1" stop-color="#0D9597"/>
+</linearGradient>
+</defs>
+<path d="M10 35L16 15" stroke="url(#barGrad)" stroke-width="6" stroke-linecap="round"/>
+<path d="M22 35L30 10" stroke="url(#barGrad)" stroke-width="6" stroke-linecap="round"/>
+<path d="M36 35L46 5" stroke="url(#barGrad)" stroke-width="6" stroke-linecap="round"/>
+<text x="60" y="32" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="#0f2636">encore</text>
+<text x="62" y="46" font-family="Inter, sans-serif" font-weight="500" font-size="10" letter-spacing="3" fill="#0D9597">BIO LABS</text>
+</svg>
+</div>
+<div class="nav-links">
+<a href="https://www.encorebiolabs.mx/catalog">Catálogo</a>
+<a href="https://www.encorebiolabs.mx/policies/shipping-policy">Envíos</a>
+<a href="https://www.encorebiolabs.mx/policies/privacy-policy">Privacidad</a>
+</div>
+</div>
+
+<!-- Main -->
+<div class="main">
+<div class="hero-content">
+<div class="eyebrow">Para investigadores de Encore</div>
+<h1>Bienvenido a<br><em>Encore Bio Labs.</em></h1>
+<p class="subtitle">Gracias por visitar nuestra plataforma. Ofrecemos péptidos de grado investigación con certificación COA, envío internacional y soporte especializado.</p>
+
+<div class="discount-block">
+<div class="discount-number">30%</div>
+<div class="discount-label">De descuento<br>en tu primer pedido</div>
+</div>
+<p class="discount-note">Ya aplicado en cada precio · Hasta 40% con volumen</p>
+
+<a href="https://www.encorebiolabs.mx/catalog" class="cta-btn">Explorar Catálogo Oficial →</a>
+<a href="https://www.encorebiolabs.mx/catalog" class="cta-secondary">Ver condiciones de envío <span>→</span></a>
+</div>
+
+<div class="visual">
+<div class="vial-container">
+<!-- SVG Vial Placeholder -->
+<svg class="vial-svg" viewBox="0 0 100 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="30" y="10" width="40" height="15" rx="2" fill="#cbd5e1"/>
+<rect x="35" y="25" width="30" height="10" fill="#94a3b8"/>
+<path d="M35 35 L30 180 C30 190 35 195 50 195 C65 195 70 190 70 180 L65 35 Z" fill="url(#vialGrad)" stroke="#5CCAC1" stroke-width="2"/>
+<defs>
+<linearGradient id="vialGrad" x1="30" y1="35" x2="70" y2="195" gradientUnits="userSpaceOnUse">
+<stop stop-color="rgba(255,255,255,0.1)"/>
+<stop offset="1" stop-color="rgba(92,202,193,0.2)"/>
+</linearGradient>
+</defs>
+<text x="50" y="120" text-anchor="middle" font-family="Inter" font-size="10" fill="#fff" font-weight="600">ENCORE</text>
+<text x="50" y="135" text-anchor="middle" font-family="Inter" font-size="8" fill="#5CCAC1">RESEARCH</text>
+</svg>
+</div>
+</div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+<div class="footer-links">
+<a href="https://www.encorebiolabs.mx/policies/privacy-policy">Privacidad</a>
+<a href="https://www.encorebiolabs.mx/policies/terms-of-service">Términos</a>
+<a href="https://www.encorebiolabs.mx/policies/shipping-policy">Envíos</a>
+</div>
+<p>WhatsApp: +1 915 359 5448 · contacto@encorebiolabs.mx</p>
+<p style="margin-top:8px;font-size:10px;color:#475569">Productos no aprobados por FDA/COFEPRIS. Venta exclusiva a investigadores calificados.</p>
+</div>
+
+</body>
+</html>
