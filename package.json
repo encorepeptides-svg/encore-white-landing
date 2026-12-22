@@ -1,0 +1,8 @@
+{
+  "name": "encore-white-landing",
+  "version": "1.0.0",
+  "description": "White landing page for Encore Bio Labs Mexico - Meta Ads compliant bridge page",
+  "scripts": {
+    "dev": "npx serve ."
+  }
+}
