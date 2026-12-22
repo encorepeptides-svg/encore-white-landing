@@ -6,104 +6,198 @@
 <meta name="robots" content="noindex, follow">
 <title>Encore Bio Labs México · Péptidos de investigación</title>
 <meta name="description" content="Péptidos de investigación con certificado de análisis. Envío desde EE. UU. a México. Soporte humano y precios transparentes.">
-<link rel="canonical" href="https://www.encorebiolabs.mx/info/">
+<link rel="canonical" href="https://info.encorebiolabs.mx/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:system-ui,-apple-system,sans-serif;background:#1a1a2e;color:#0E1B24;line-height:1.6}
-.card{max-width:430px;margin:0 auto;background:#F7F5F0;min-height:100vh}
-.badge{background:#0E1B24;color:#F7F5F0;text-align:center;padding:8px 16px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:600}
-.promo{background:linear-gradient(135deg,#C8A24A,#a8883a);color:#0E1B24;text-align:center;padding:12px 16px;font-size:15px;font-weight:700}
-.promo span{font-size:22px}
-.hero{padding:28px 24px 20px;text-align:center}
-.hero h1{font-size:22px;font-weight:700;color:#0E1B24;margin-bottom:8px;line-height:1.2}
-.hero p{font-size:14px;color:#4a5568;margin-bottom:16px}
-.bullets{padding:0 24px 20px}
-.bullet{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid #e2e8f0}
-.bullet:last-child{border-bottom:none}
-.bullet-icon{width:28px;height:28px;background:#0F6B5C;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:14px}
-.bullet-text{font-size:13px;color:#2d3748}
-.bullet-text strong{color:#0E1B24}
-.disclaimer{margin:0 24px 20px;padding:12px;background:#fff;border-left:3px solid #C8A24A;border-radius:4px;font-size:11px;color:#718096}
-.cta-section{padding:0 24px 20px;text-align:center}
-.cta{display:block;width:100%;padding:16px 24px;background:#0F6B5C;color:#fff;text-decoration:none;border-radius:8px;font-size:16px;font-weight:600}
-.cta:hover{background:#0a4d42}
-.cta-sub{font-size:11px;color:#718096;margin-top:6px}
-.faq{padding:0 24px 20px}
-.faq h2{font-size:16px;font-weight:600;margin-bottom:12px;color:#0E1B24}
-.faq-item{margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid #e2e8f0}
-.faq-item:last-child{border-bottom:none}
-.faq-q{font-size:13px;font-weight:600;color:#0E1B24;margin-bottom:4px}
-.faq-a{font-size:12px;color:#4a5568}
-.footer{background:#0E1B24;color:#a0aec0;padding:20px;font-size:10px;text-align:center}
-.footer a{color:#C8A24A;text-decoration:none}
-.footer p{margin-bottom:6px}
+body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:#0a0f1a;color:#0E1B24;line-height:1.7;-webkit-font-smoothing:antialiased}
+.card{max-width:480px;margin:0 auto;background:#faf9f7;min-height:100vh;position:relative;overflow:hidden}
+
+/* Header con logo */
+.header{background:linear-gradient(180deg,#0E1B24 0%,#132233 100%);padding:24px 24px 20px;text-align:center;position:relative}
+.header::after{content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,#C8A24A,transparent)}
+.logo{display:inline-flex;align-items:center;gap:10px;margin-bottom:4px}
+.logo-icon{width:36px;height:36px}
+.logo-text{font-size:18px;font-weight:700;color:#F7F5F0;letter-spacing:0.5px}
+.logo-text span{color:#C8A24A}
+.header-sub{font-size:11px;color:#8899aa;letter-spacing:2px;text-transform:uppercase;font-weight:500}
+
+/* Promo bar */
+.promo{background:linear-gradient(135deg,#C8A24A 0%,#d4af5a 50%,#C8A24A 100%);color:#0E1B24;text-align:center;padding:14px 20px;font-size:14px;font-weight:600;position:relative;overflow:hidden}
+.promo::before{content:'';position:absolute;top:0;left:-100%;width:200%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.15),transparent);animation:shimmer 3s infinite}
+@keyframes shimmer{0%{transform:translateX(-50%)}100%{transform:translateX(50%)}}
+.promo span{font-size:20px;font-weight:700;display:block;margin-top:2px}
+
+/* Hero */
+.hero{padding:36px 28px 28px;text-align:center;background:linear-gradient(180deg,#faf9f7 0%,#f5f3ef 100%);position:relative}
+.hero::before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:60px;height:2px;background:#C8A24A;border-radius:1px}
+.hero h1{font-size:24px;font-weight:700;color:#0E1B24;margin-bottom:12px;line-height:1.3;letter-spacing:-0.3px}
+.hero p{font-size:15px;color:#5a6577;max-width:360px;margin:0 auto;line-height:1.7}
+
+/* Tarjetas de beneficios */
+.benefits{padding:0 24px 24px}
+.benefits-title{font-size:11px;color:#8899aa;letter-spacing:2px;text-transform:uppercase;font-weight:600;text-align:center;margin-bottom:16px}
+.benefit-card{background:#fff;border:1px solid #e8e6e1;border-radius:12px;padding:18px 16px;margin-bottom:10px;display:flex;gap:14px;align-items:flex-start;transition:all .2s ease;box-shadow:0 1px 3px rgba(0,0,0,0.04)}
+.benefit-card:hover{border-color:#C8A24A;box-shadow:0 4px 12px rgba(200,162,74,0.1)}
+.benefit-icon{width:40px;height:40px;background:linear-gradient(135deg,#0F6B5C,#0a5247);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:18px}
+.benefit-text{font-size:13px;color:#2d3748;line-height:1.6}
+.benefit-text strong{color:#0E1B24;font-weight:600;display:block;margin-bottom:2px;font-size:14px}
+
+/* Disclaimer */
+.disclaimer{margin:0 24px 24px;padding:16px;background:linear-gradient(135deg,#fffef8,#fff9e6);border:1px solid #e8e0c8;border-left:3px solid #C8A24A;border-radius:8px;font-size:12px;color:#6b5d3a;line-height:1.7}
+.disclaimer strong{color:#0E1B24}
+
+/* CTA */
+.cta-section{padding:0 24px 24px;text-align:center}
+.cta{display:block;width:100%;padding:18px 24px;background:linear-gradient(135deg,#0F6B5C 0%,#0a5247 100%);color:#fff;text-decoration:none;border-radius:12px;font-size:16px;font-weight:600;transition:all .2s ease;box-shadow:0 4px 14px rgba(15,107,92,0.3);letter-spacing:0.2px}
+.cta:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(15,107,92,0.4)}
+.cta-sub{font-size:12px;color:#8899aa;margin-top:10px;line-height:1.5}
+
+/* Divider */
+.divider{height:1px;background:linear-gradient(90deg,transparent,#e8e6e1,transparent);margin:0 24px 24px}
+
+/* FAQ */
+.faq{padding:0 24px 24px}
+.faq h2{font-size:18px;font-weight:600;color:#0E1B24;margin-bottom:16px;text-align:center;letter-spacing:-0.2px}
+.faq-item{margin-bottom:14px;padding:16px;background:#fff;border:1px solid #e8e6e1;border-radius:10px}
+.faq-item:last-child{margin-bottom:0}
+.faq-q{font-size:14px;font-weight:600;color:#0E1B24;margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.faq-q::before{content:'Q';width:22px;height:22px;background:#0F6B5C;color:#fff;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0}
+.faq-a{font-size:13px;color:#5a6577;padding-left:30px;line-height:1.7}
+
+/* Footer */
+.footer{background:linear-gradient(180deg,#0E1B24 0%,#0a1520 100%);color:#8899aa;padding:28px 24px;font-size:11px;text-align:center;position:relative}
+.footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,#C8A24A,transparent)}
+.footer-brand{font-size:14px;font-weight:600;color:#F7F5F0;margin-bottom:12px;letter-spacing:0.3px}
+.footer a{color:#C8A24A;text-decoration:none;transition:color .2s}
+.footer a:hover{color:#d4af5a}
+.footer-links{margin:10px 0;display:flex;justify-content:center;gap:6px;flex-wrap:wrap}
+.footer-links span{color:#3a4555}
+.footer-disclaimer{margin-top:14px;padding-top:14px;border-top:1px solid #1a2a3a;color:#5a6a7a;font-size:10px;line-height:1.6}
+
+/* Trust badges */
+.trust{display:flex;justify-content:center;gap:20px;padding:0 24px 20px;flex-wrap:wrap}
+.trust-item{display:flex;align-items:center;gap:6px;font-size:11px;color:#8899aa;font-weight:500}
+.trust-item svg{width:16px;height:16px;fill:#0F6B5C}
 </style>
 </head>
 <body>
 <div class="card">
 
-<div class="badge">Sitio informativo · Encore Bio Labs México</div>
+<!-- Header -->
+<div class="header">
+<div class="logo">
+<svg class="logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="36" height="36" rx="8" fill="#C8A24A"/>
+<path d="M10 12h6c2.2 0 4 1.8 4 4s-1.8 4-4 4h-6V12zm0 8h6c2.2 0 4 1.8 4 4s-1.8 4-4 4h-6v-8z" fill="#0E1B24"/>
+<path d="M20 12h6v4h-6zM20 20h6v4h-6z" fill="#0E1B24" opacity="0.6"/>
+</svg>
+<div class="logo-text">Encore <span>Bio Labs</span></div>
+</div>
+<div class="header-sub">Sitio informativo oficial</div>
+</div>
 
-<div class="promo">🔬 Obtén hasta <span>30% de descuento</span> en tu primer pedido</div>
+<!-- Promo -->
+<div class="promo">
+🔬 Obtén hasta
+<span>30% de descuento</span>
+en tu primer pedido
+</div>
 
+<!-- Hero -->
 <div class="hero">
 <h1>Péptidos de investigación: qué son y cómo se eligen</h1>
 <p>Antes de entrar a la tienda, revisa qué encontrarás, cómo se envía y qué respalda cada vial.</p>
 </div>
 
-<div class="bullets">
-<div class="bullet">
-<div class="bullet-icon">✓</div>
-<div class="bullet-text"><strong>20+ materiales de referencia</strong> con COA por lote disponible.</div>
+<!-- Benefits -->
+<div class="benefits">
+<div class="benefits-title">¿Por qué elegirnos?</div>
+<div class="benefit-card">
+<div class="benefit-icon">🧪</div>
+<div class="benefit-text"><strong>20+ materiales de referencia</strong>Con certificado de análisis (COA) por lote disponible para verificación.</div>
 </div>
-<div class="bullet">
-<div class="bullet-icon">✓</div>
-<div class="bullet-text"><strong>Envío desde EE. UU.</strong> con empaque discreto y rastreo.</div>
+<div class="benefit-card">
+<div class="benefit-icon">📦</div>
+<div class="benefit-text"><strong>Envío desde EE. UU.</strong>Empaque discreto con rastreo en tiempo real hasta tu puerta.</div>
 </div>
-<div class="bullet">
-<div class="bullet-icon">✓</div>
-<div class="bullet-text"><strong>Soporte humano por WhatsApp</strong> en minutos.</div>
+<div class="benefit-card">
+<div class="benefit-icon">💬</div>
+<div class="benefit-text"><strong>Soporte humano por WhatsApp</strong>Respuesta en minutos, no bots ni formularios automáticos.</div>
 </div>
-<div class="bullet">
-<div class="bullet-icon">✓</div>
-<div class="bullet-text"><strong>Precios transparentes</strong> sin membresías.</div>
+<div class="benefit-card">
+<div class="benefit-icon">💰</div>
+<div class="benefit-text"><strong>Precios transparentes</strong>Sin membresías, sin letras chiquitas, sin cargos ocultos.</div>
 </div>
 </div>
 
+<!-- Disclaimer -->
 <div class="disclaimer">
-<strong>⚠️ Uso de investigación exclusivamente.</strong> No son medicamentos ni suplementos. No aprobados por FDA/COFEPRIS para uso humano. Venta a investigadores calificados.
+<strong>️ Uso de investigación exclusivamente.</strong> Estos productos no son medicamentos, suplementos ni alimentos. No están aprobados por FDA ni COFEPRIS para uso humano. Venta exclusiva a investigadores calificados.
 </div>
 
+<!-- CTA 1 -->
 <div class="cta-section">
 <a href="https://www.encorebiolabs.mx/catalog" class="cta">Ir a la tienda oficial →</a>
 <p class="cta-sub">Catálogo completo, precios por concentración y documentación de lote.</p>
 </div>
 
+<div class="divider"></div>
+
+<!-- FAQ -->
 <div class="faq">
 <h2>Preguntas frecuentes</h2>
 <div class="faq-item">
 <div class="faq-q">¿Qué significa "uso de investigación"?</div>
-<div class="faq-a">Los péptidos se venden como materiales de referencia para estudios de laboratorio. Cada vial incluye un COA que certifica pureza y concentración.</div>
+<div class="faq-a">Los péptidos se venden como materiales de referencia para estudios de laboratorio, no como productos de consumo. Cada vial incluye un COA que certifica pureza y concentración para fines analíticos.</div>
 </div>
 <div class="faq-item">
 <div class="faq-q">¿Cuánto tarda el envío a México?</div>
-<div class="faq-a">Pedidos procesados el mismo día (antes de 2 PM CT). Tránsito de 3-7 días hábiles con rastreo.</div>
+<div class="faq-a">Los pedidos se procesan el mismo día (antes de 2 PM CT). El tiempo de tránsito a México es de 3-7 días hábiles con rastreo incluido.</div>
 </div>
 <div class="faq-item">
 <div class="faq-q">¿Cómo sé que el producto es legítimo?</div>
-<div class="faq-a">Cada lote tiene COA verificable con pruebas HPLC y espectrometría de masa. Puedes solicitarlo antes de comprar.</div>
+<div class="faq-a">Cada lote tiene un certificado de análisis (COA) verificable con pruebas HPLC y espectrometría de masa. Puedes solicitarlo antes de comprar.</div>
 </div>
 </div>
 
+<!-- CTA 2 -->
 <div class="cta-section">
 <a href="https://www.encorebiolabs.mx/catalog" class="cta">Ver catálogo y obtener 30% de descuento →</a>
 </div>
 
+<!-- Trust -->
+<div class="trust">
+<div class="trust-item">
+<svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+COA verificado
+</div>
+<div class="trust-item">
+<svg viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1s3.1 1.39 3.1 3.1v2z"/></svg>
+Envío seguro
+</div>
+<div class="trust-item">
+<svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+Soporte humano
+</div>
+</div>
+
+<!-- Footer -->
 <div class="footer">
-<p><strong>Encore Bio Labs México</strong></p>
+<div class="footer-brand">Encore Bio Labs México</div>
 <p>WhatsApp: +1 915 359 5448 · contacto@encorebiolabs.mx</p>
-<p><a href="https://www.encorebiolabs.mx/policies/privacy-policy">Aviso de privacidad</a> · <a href="https://www.encorebiolabs.mx/policies/terms-of-service">Términos</a> · <a href="https://www.encorebiolabs.mx/policies/shipping-policy">Envíos</a></p>
-<p style="margin-top:10px;color:#718096">Productos no aprobados por FDA/COFEPRIS para uso humano.</p>
+<div class="footer-links">
+<a href="https://www.encorebiolabs.mx/policies/privacy-policy">Aviso de privacidad</a>
+<span>·</span>
+<a href="https://www.encorebiolabs.mx/policies/terms-of-service">Términos</a>
+<span>·</span>
+<a href="https://www.encorebiolabs.mx/policies/shipping-policy">Envíos</a>
+</div>
+<div class="footer-disclaimer">
+Los productos no están aprobados por FDA/COFEPRIS para uso humano. Venta exclusiva a investigadores calificados.
+</div>
 </div>
 
 </div>
