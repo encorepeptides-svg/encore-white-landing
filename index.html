@@ -4,55 +4,57 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, follow">
-<title>Encore Bio Labs México · Péptidos de investigación</title>
+<meta name="theme-color" content="#071724">
+<title>Encore Bio Labs · Péptidos de investigación</title>
 <meta name="description" content="Péptidos de investigación con certificado de análisis. Envío desde EE. UU. a México. Soporte humano y precios transparentes.">
 <link rel="canonical" href="https://info.encorebiolabs.mx/">
+<link rel="icon" type="image/svg+xml" href="https://www.encorebiolabs.mx/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:#0a0f1a;color:#0E1B24;line-height:1.7;-webkit-font-smoothing:antialiased}
-.card{max-width:480px;margin:0 auto;background:#faf9f7;min-height:100vh;position:relative;overflow:hidden}
+body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:#071724;color:#020810;line-height:1.7;-webkit-font-smoothing:antialiased}
+.card{max-width:480px;margin:0 auto;background:#faf9f7;min-height:100vh;position:relative}
 
-/* Header con logo */
-.header{background:linear-gradient(180deg,#0E1B24 0%,#132233 100%);padding:24px 24px 20px;text-align:center;position:relative}
-.header::after{content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,#C8A24A,transparent)}
-.logo{display:inline-flex;align-items:center;gap:10px;margin-bottom:4px}
-.logo-icon{width:36px;height:36px}
-.logo-text{font-size:18px;font-weight:700;color:#F7F5F0;letter-spacing:0.5px}
-.logo-text span{color:#C8A24A}
-.header-sub{font-size:11px;color:#8899aa;letter-spacing:2px;text-transform:uppercase;font-weight:500}
+/* Header */
+.header{background:#071724;padding:28px 24px 22px;text-align:center;position:relative}
+.header::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,#5CCAC1,#0D9597,transparent)}
+.logo{display:inline-flex;align-items:center;gap:10px;margin-bottom:6px}
+.logo svg{width:32px;height:32px}
+.logo-text{font-size:17px;font-weight:700;color:#ffffff;letter-spacing:0.3px}
+.logo-text span{background:linear-gradient(135deg,#5CCAC1,#0D9597);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.header-sub{font-size:10px;color:#8899aa;letter-spacing:2.5px;text-transform:uppercase;font-weight:500}
 
-/* Promo bar */
-.promo{background:linear-gradient(135deg,#C8A24A 0%,#d4af5a 50%,#C8A24A 100%);color:#0E1B24;text-align:center;padding:14px 20px;font-size:14px;font-weight:600;position:relative;overflow:hidden}
-.promo::before{content:'';position:absolute;top:0;left:-100%;width:200%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.15),transparent);animation:shimmer 3s infinite}
+/* Promo */
+.promo{background:linear-gradient(135deg,#ffd236 0%,#fee685 50%,#ffd236 100%);color:#071724;text-align:center;padding:14px 20px;font-size:14px;font-weight:600;position:relative;overflow:hidden}
+.promo::before{content:'';position:absolute;top:0;left:-100%;width:200%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.2),transparent);animation:shimmer 3s infinite}
 @keyframes shimmer{0%{transform:translateX(-50%)}100%{transform:translateX(50%)}}
 .promo span{font-size:20px;font-weight:700;display:block;margin-top:2px}
 
 /* Hero */
 .hero{padding:36px 28px 28px;text-align:center;background:linear-gradient(180deg,#faf9f7 0%,#f5f3ef 100%);position:relative}
-.hero::before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:60px;height:2px;background:#C8A24A;border-radius:1px}
-.hero h1{font-size:24px;font-weight:700;color:#0E1B24;margin-bottom:12px;line-height:1.3;letter-spacing:-0.3px}
-.hero p{font-size:15px;color:#5a6577;max-width:360px;margin:0 auto;line-height:1.7}
+.hero::before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:48px;height:2px;background:linear-gradient(90deg,#5CCAC1,#0D9597);border-radius:1px}
+.hero h1{font-size:24px;font-weight:700;color:#020810;margin-bottom:12px;line-height:1.3;letter-spacing:-0.3px}
+.hero p{font-size:15px;color:#4a5568;max-width:360px;margin:0 auto;line-height:1.7}
 
-/* Tarjetas de beneficios */
+/* Benefits */
 .benefits{padding:0 24px 24px}
-.benefits-title{font-size:11px;color:#8899aa;letter-spacing:2px;text-transform:uppercase;font-weight:600;text-align:center;margin-bottom:16px}
+.benefits-title{font-size:10px;color:#8899aa;letter-spacing:2.5px;text-transform:uppercase;font-weight:600;text-align:center;margin-bottom:16px}
 .benefit-card{background:#fff;border:1px solid #e8e6e1;border-radius:12px;padding:18px 16px;margin-bottom:10px;display:flex;gap:14px;align-items:flex-start;transition:all .2s ease;box-shadow:0 1px 3px rgba(0,0,0,0.04)}
-.benefit-card:hover{border-color:#C8A24A;box-shadow:0 4px 12px rgba(200,162,74,0.1)}
-.benefit-icon{width:40px;height:40px;background:linear-gradient(135deg,#0F6B5C,#0a5247);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:18px}
+.benefit-card:hover{border-color:#5CCAC1;box-shadow:0 4px 12px rgba(92,202,193,0.12)}
+.benefit-icon{width:40px;height:40px;background:linear-gradient(135deg,#5CCAC1,#0D9597);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:18px}
 .benefit-text{font-size:13px;color:#2d3748;line-height:1.6}
-.benefit-text strong{color:#0E1B24;font-weight:600;display:block;margin-bottom:2px;font-size:14px}
+.benefit-text strong{color:#020810;font-weight:600;display:block;margin-bottom:2px;font-size:14px}
 
 /* Disclaimer */
-.disclaimer{margin:0 24px 24px;padding:16px;background:linear-gradient(135deg,#fffef8,#fff9e6);border:1px solid #e8e0c8;border-left:3px solid #C8A24A;border-radius:8px;font-size:12px;color:#6b5d3a;line-height:1.7}
-.disclaimer strong{color:#0E1B24}
+.disclaimer{margin:0 24px 24px;padding:16px;background:linear-gradient(135deg,#fffef8,#fff9e6);border:1px solid #e8e0c8;border-left:3px solid #ffd236;border-radius:8px;font-size:12px;color:#6b5d3a;line-height:1.7}
+.disclaimer strong{color:#020810}
 
 /* CTA */
 .cta-section{padding:0 24px 24px;text-align:center}
-.cta{display:block;width:100%;padding:18px 24px;background:linear-gradient(135deg,#0F6B5C 0%,#0a5247 100%);color:#fff;text-decoration:none;border-radius:12px;font-size:16px;font-weight:600;transition:all .2s ease;box-shadow:0 4px 14px rgba(15,107,92,0.3);letter-spacing:0.2px}
-.cta:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(15,107,92,0.4)}
+.cta{display:block;width:100%;padding:18px 24px;background:linear-gradient(135deg,#0D9597 0%,#00776e 100%);color:#fff;text-decoration:none;border-radius:12px;font-size:16px;font-weight:600;transition:all .2s ease;box-shadow:0 4px 14px rgba(13,149,151,0.3);letter-spacing:0.2px}
+.cta:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(13,149,151,0.4)}
 .cta-sub{font-size:12px;color:#8899aa;margin-top:10px;line-height:1.5}
 
 /* Divider */
@@ -60,27 +62,29 @@ body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:#0a0f1a;c
 
 /* FAQ */
 .faq{padding:0 24px 24px}
-.faq h2{font-size:18px;font-weight:600;color:#0E1B24;margin-bottom:16px;text-align:center;letter-spacing:-0.2px}
+.faq h2{font-size:18px;font-weight:600;color:#020810;margin-bottom:16px;text-align:center;letter-spacing:-0.2px}
 .faq-item{margin-bottom:14px;padding:16px;background:#fff;border:1px solid #e8e6e1;border-radius:10px}
 .faq-item:last-child{margin-bottom:0}
-.faq-q{font-size:14px;font-weight:600;color:#0E1B24;margin-bottom:6px;display:flex;align-items:center;gap:8px}
-.faq-q::before{content:'Q';width:22px;height:22px;background:#0F6B5C;color:#fff;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0}
-.faq-a{font-size:13px;color:#5a6577;padding-left:30px;line-height:1.7}
+.faq-q{font-size:14px;font-weight:600;color:#020810;margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.faq-q::before{content:'Q';width:22px;height:22px;background:linear-gradient(135deg,#5CCAC1,#0D9597);color:#fff;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0}
+.faq-a{font-size:13px;color:#4a5568;padding-left:30px;line-height:1.7}
+
+/* Trust */
+.trust{display:flex;justify-content:center;gap:20px;padding:0 24px 20px;flex-wrap:wrap}
+.trust-item{display:flex;align-items:center;gap:6px;font-size:11px;color:#8899aa;font-weight:500}
+.trust-item svg{width:16px;height:16px}
+.trust-item svg path{fill:#0D9597}
 
 /* Footer */
-.footer{background:linear-gradient(180deg,#0E1B24 0%,#0a1520 100%);color:#8899aa;padding:28px 24px;font-size:11px;text-align:center;position:relative}
-.footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,#C8A24A,transparent)}
-.footer-brand{font-size:14px;font-weight:600;color:#F7F5F0;margin-bottom:12px;letter-spacing:0.3px}
-.footer a{color:#C8A24A;text-decoration:none;transition:color .2s}
-.footer a:hover{color:#d4af5a}
+.footer{background:#071724;color:#8899aa;padding:28px 24px;font-size:11px;text-align:center;position:relative}
+.footer::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,#5CCAC1,#0D9597,transparent)}
+.footer-brand{font-size:14px;font-weight:600;color:#ffffff;margin-bottom:12px;letter-spacing:0.3px}
+.footer-brand span{background:linear-gradient(135deg,#5CCAC1,#0D9597);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.footer a{color:#5CCAC1;text-decoration:none;transition:color .2s}
+.footer a:hover{color:#8eddd6}
 .footer-links{margin:10px 0;display:flex;justify-content:center;gap:6px;flex-wrap:wrap}
 .footer-links span{color:#3a4555}
 .footer-disclaimer{margin-top:14px;padding-top:14px;border-top:1px solid #1a2a3a;color:#5a6a7a;font-size:10px;line-height:1.6}
-
-/* Trust badges */
-.trust{display:flex;justify-content:center;gap:20px;padding:0 24px 20px;flex-wrap:wrap}
-.trust-item{display:flex;align-items:center;gap:6px;font-size:11px;color:#8899aa;font-weight:500}
-.trust-item svg{width:16px;height:16px;fill:#0F6B5C}
 </style>
 </head>
 <body>
@@ -89,10 +93,18 @@ body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:#0a0f1a;c
 <!-- Header -->
 <div class="header">
 <div class="logo">
-<svg class="logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="36" height="36" rx="8" fill="#C8A24A"/>
-<path d="M10 12h6c2.2 0 4 1.8 4 4s-1.8 4-4 4h-6V12zm0 8h6c2.2 0 4 1.8 4 4s-1.8 4-4 4h-6v-8z" fill="#0E1B24"/>
-<path d="M20 12h6v4h-6zM20 20h6v4h-6z" fill="#0E1B24" opacity="0.6"/>
+<svg viewBox="-6 5 238 238" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="encoreMark" x1="0" y1="14" x2="0" y2="231" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#5CCAC1"/>
+<stop offset="1" stop-color="#0D9597"/>
+</linearGradient>
+</defs>
+<g fill="none" stroke="url(#encoreMark)" stroke-width="45.5" stroke-linecap="round">
+<path d="M40.1 154.1 29.1 200.9"/>
+<path d="M116.1 103.1 91.7 206.9"/>
+<path d="M197.9 42.1 159.2 206.9"/>
+</g>
 </svg>
 <div class="logo-text">Encore <span>Bio Labs</span></div>
 </div>
@@ -116,7 +128,7 @@ en tu primer pedido
 <div class="benefits">
 <div class="benefits-title">¿Por qué elegirnos?</div>
 <div class="benefit-card">
-<div class="benefit-icon">🧪</div>
+<div class="benefit-icon"></div>
 <div class="benefit-text"><strong>20+ materiales de referencia</strong>Con certificado de análisis (COA) por lote disponible para verificación.</div>
 </div>
 <div class="benefit-card">
@@ -135,7 +147,7 @@ en tu primer pedido
 
 <!-- Disclaimer -->
 <div class="disclaimer">
-<strong>️ Uso de investigación exclusivamente.</strong> Estos productos no son medicamentos, suplementos ni alimentos. No están aprobados por FDA ni COFEPRIS para uso humano. Venta exclusiva a investigadores calificados.
+<strong>⚠️ Uso de investigación exclusivamente.</strong> Estos productos no son medicamentos, suplementos ni alimentos. No están aprobados por FDA ni COFEPRIS para uso humano. Venta exclusiva a investigadores calificados.
 </div>
 
 <!-- CTA 1 -->
@@ -186,7 +198,7 @@ Soporte humano
 
 <!-- Footer -->
 <div class="footer">
-<div class="footer-brand">Encore Bio Labs México</div>
+<div class="footer-brand">Encore <span>Bio Labs</span> México</div>
 <p>WhatsApp: +1 915 359 5448 · contacto@encorebiolabs.mx</p>
 <div class="footer-links">
 <a href="https://www.encorebiolabs.mx/policies/privacy-policy">Aviso de privacidad</a>
