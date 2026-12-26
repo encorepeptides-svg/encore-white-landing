@@ -39,6 +39,7 @@ Con el proxy de Cloudflare activo (nube naranja), Meta recibiría la IP de Cloud
 - [ ] Los dos CTA abren la tienda y la dirección conserva `fbclid`.
 - [ ] En la tienda, una compra que llega desde G1 se atribuye solo a G1. Mientras la separación de eventos siga en vista previa, la tienda puede atribuirla a otro Pixel.
 - [ ] El aviso de privacidad incluye la razón social y el domicilio del responsable.
+- [ ] Lo que la landing afirma coincide con la tienda ese día: envío a México y Estados Unidos, folio antes del pago, guía al despachar, recolección en Ciudad Juárez o El Paso, precios en USD y MXN y COA a solicitud.
 - [ ] La página abre bien en el navegador de Instagram y Facebook, en iPhone y Android.
 - [ ] El dominio está verificado en el negocio de Meta que administra el Pixel G1.
 
