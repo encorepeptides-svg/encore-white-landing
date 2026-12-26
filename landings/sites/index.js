@@ -1,6 +1,7 @@
 import g1 from './g1.js';
+import g2 from './g2.js';
 
-const sites = { g1 };
+const sites = { g1, g2 };
 
 export function getSite(id) {
   const site = Object.hasOwn(sites, id ?? '') ? sites[id] : null;
